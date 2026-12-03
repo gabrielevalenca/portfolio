@@ -19,12 +19,12 @@ const projects = [
         link: "pages/projects/cofre-seguro.html"
     },
 
-    {
+    /*{
     title: "Portfólio Pessoal",
     image: "assets/images/portfolio.png",
     description: "Site para apresentação dos meus projetos e habilidades.",
     link: "pages/projects/portfolio-pessoal.html"
-    },
+    },*/
 
     {
         title: "App para Loja de Móveis - AppSheet",
