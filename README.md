@@ -10,7 +10,7 @@ Este projeto foi desenvolvido para apresentar minha trajetória de transição d
 
 > O site está disponível através do GitHub Pages:
 
-[🔗 **Portfólio Online**](https://gabrielevalenca.github.io/)
+[🔗 **Portfólio Online**](https://gabrielevalenca.github.io/portfolio)
 
 
 ---
